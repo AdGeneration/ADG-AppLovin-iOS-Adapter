@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
-            exact: "13.7.0"
+            exact: "13.7.1"
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ADGAppLovinAdapter",
-            url: "https://github.com/AdGeneration/ADG-AppLovin-iOS-Adapter/releases/download/13.7.0/ADGAppLovin.xcframework.zip",
-            checksum: "e14a8553428ea21565a0cbb89a78ff476e1adb09522c97fd14bb160c88e7e5bb"
+            url: "https://github.com/AdGeneration/ADG-AppLovin-iOS-Adapter/releases/download/13.7.100/ADGAppLovin.xcframework.zip",
+            checksum: "cf27a256ab19433ec63ce37b7b275db804d58de9c985ecc58d424c803b29744c"
         ),
     ]
 )
